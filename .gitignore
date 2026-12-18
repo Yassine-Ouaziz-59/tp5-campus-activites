@@ -42,3 +42,9 @@ yarn-error.*
 
 # local tool settings
 .claude/
+.vscode/
+
+# project local files (not for GitHub)
+captures/
+AGENTS.md
+
